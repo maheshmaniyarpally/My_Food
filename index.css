@@ -1,0 +1,120 @@
+body{
+     padding: 0;
+     margin: 0;
+     font-family: sans-serif;
+}
+.section1{
+     /* border: 2px solid ; */
+     display: flex;
+     justify-content: space-around;
+     font-size: 22px;
+     position: sticky;
+     top: 0;
+     background-color: white;
+     
+
+}
+.section2{
+     margin-top: 70px;
+     display: grid;
+     grid-template-columns: 260px 260px 260px 260px;
+     /* gap: 5px; */
+     justify-content: center;
+     row-gap: 60px;
+}
+.div1>img{
+     width: 242px;
+     height: 343px;
+}
+.para1{
+     text-align: center;
+     color: rgb(0, 0, 0);
+     width:240px ;
+}
+.para2{
+     width: 240px;
+     padding: 0 0 0 10px;
+}
+.div2{
+     display: flex;
+     gap: 15px;
+     justify-content: center;
+
+     
+}
+.div2>p{
+     font-size: 14px;
+}
+.div2>p:hover{
+     background-color: black;
+     color: white;
+     padding:0 0 0 5px;
+}
+.section3{
+     text-align: center;
+     /* display: flex; */
+     justify-content: center;
+
+}
+.section3>img{
+     width: 756px;
+     height: 517px;
+}
+.section4{
+     /* border: 2px solid; */
+     /* display: flex; */
+     justify-content: center;
+     /* width: 1000px; */
+     text-align: center;
+}
+.section4>.para3{
+     justify-content: center;
+     text-align: center;
+     padding: 0 155px;
+     font-weight: 100;
+     font-size: 14px;
+     /* width: 800px; */
+}
+.para4{
+     font-size: 14px;
+     padding: 3px;
+}
+.section5{
+     display: flex;
+     justify-content:center ;
+     /* width: 808px; */
+     height: 240px;
+     gap: 30px;
+}
+.section5>div{
+     /* text-align: center; */
+     /* border: 2px solid; */
+     width: 348px;
+  /* height: 106px; */
+
+}
+.img1{
+     margin-top: 10px;
+     width: 45px;
+     height: 45px;
+}
+.div7{
+     /* padding: 0; */
+     /* margin: 0; */
+     display: flex;
+     justify-content: left;
+}
+.div7:hover{
+     background-color: rgb(197, 206, 206);
+}
+span{
+     line-height: 30px;
+     color: white;
+     background-color: rgb(108, 105, 105);
+     font-size: 14px;
+     padding: 2px;
+
+}
+hr{
+     opacity: 0.4;
+}
